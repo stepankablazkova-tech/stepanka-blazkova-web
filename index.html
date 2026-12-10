@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="cs">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Štěpánka Blažková – Portfolio</title>
+  <link rel="icon" type="image/x-icon" href="./img/logo.png">
+  <meta name="description"
+    content="Portfolio a životopis Štěpánky Blažkové – digitalizace a automatizace, web design, e-shopy, foto a video.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:ital,opsz,wght@1,9..144,300;1,9..144,400&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+
+<body>
+
+  <!--
+  ============================================================
+  JAK DOPLNIT OBRÁZKY A VIDEA
+  ------------------------------------------------------------
+  Vytvoř vedle tohoto souboru složky:   img/   a   video/
+  Pak do nich nahraj soubory se stejnými názvy, jaké jsou v kódu
+  (např. img/profil.jpg, video/eshop-1.mp4, img/foto-1.jpg ...).
+  Dokud soubor neexistuje, zobrazí se šedý zástupný rámeček
+  s názvem souboru, který tam patří.
+  Chceš jiný název? Změň ho v atributu src="..." i data-label="...".
+  ============================================================
+-->
+
+  <!-- ========== HLAVIČKA ========== -->
+  <header class="site-header">
+    <a href="#top" class="logo">Š<span>B</span></a>
+    <nav>
+      <a href="#o-mne">O mně</a>
+      <a href="#vzdelani">Vzdělání</a>
+      <a href="#zkusenosti">Zkušenosti</a>
+      <a href="#dovednosti">Dovednosti</a>
+      <a href="#projekty">Projekty</a>
+      <a href="#kontakt" class="pill">Kontakt</a>
+    </nav>
+  </header>
+
+  <main id="top">
+
+    <!-- ========== HERO ========== -->
+    <section class="hero">
+      <div class="hero-text">
+        <p class="eyebrow fade-in" style="--d:.1s">✢ Něco o mně 2026 ✢</p>
+        <h1>
+          <span class="line serif"><span style="--d:.15s">Štěpánka</span></span>
+          <span class="line"><span style="--d:.3s">Blažková</span></span>
+        </h1>
+        <p class="lead fade-in" style="--d:.7s">
+          Studentka Ekonomiky a managementu, která propojuje analytické myšlení
+          s&nbsp;kreativitou – od Power aplikací přes e-shopy až po foto a video.
+        </p>
+        <div class="hero-cta fade-in" style="--d:.9s">
+          <a href="#projekty" class="btn">Moje projekty</a>
+          <a href="#o-mne" class="btn ghost">Více o mně</a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="media arch reveal-img" data-label="/img/profil.png (portrét, na výšku 4:5)">
+          <img src="./img/profil.png" alt="Štěpánka Blažková" onerror="this.remove()">
+        </div>
+        <span class="spiral s1"></span>
+        <span class="spiral s2"></span>
+        <span class="spiral s3"></span>
+      </div>
+    </section>
+
+    <!-- ========== O MNĚ ========== -->
+    <section class="about" id="o-mne">
+      <div class="about-photo">
+        <div class="media reveal-img" data-label="/img/profil.png (např. při práci / s foťákem)">
+          <img src="/img/profil2.png" alt="Štěpánka při práci" loading="lazy" onerror="this.remove()">
+        </div>
+      </div>
+      <div class="about-text reveal">
+        <p class="label">O mně</p>
+        <h2>Analytika <em>&amp;</em> kreativita</h2>
+        <p>
+          Jsem studentka oboru Ekonomika a management - Řízení prodeje a marketingu s vášní pro technologie a kreativní
+          tvorbu.
+          Aktuálně působím v týmu Digitalizace a automatizace (Student Talent program) ve Škoda Auto, kde se zaměřuji
+          na vývoj Power aplikací a vymýšlení automatizací.
+        </p>
+        <p>
+          Ráda propojuji analytické myšlení s kreativitou – kromě automatizace procesů se věnuji
+          grafickému a webovému designu, fotografování a tvorbě videí. Jsem proaktivní, rychle si
+          osvojuji nové nástroje a hledám příležitosti, kde mohu své znalosti dále rozvíjet.
+        </p>
+        <ul class="facts">
+          <li><b>Bc.</b> Ekonomika a management - Řízení prodeje a marketingu</li>
+          <li><b>Škoda Auto</b>Stáž na Náboru & podpora Talentových programů + Leader týmu Digitalizace a automatizace v
+            STP</li>
+          <li><b>B2</b> angličtina</li>
+          <li><b>Řidičský průkaz</b> skupina B</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ========== VZDĚLÁNÍ ========== -->
+    <section class="block" id="vzdelani">
+      <div class="block-head reveal">
+        <p class="label">Vzdělání</p>
+        <h2>Vzdělání a odborná <em>příprava</em></h2>
+      </div>
+      <div class="rows">
+        <article class="row reveal">
+          <span class="when">09/2024 – dnes</span>
+          <div class="what">
+            <h3>Bakalář (Bc.) – Ekonomika a management, Řízení prodeje a marketingu</h3>
+            <p class="where">Škoda Auto Vysoká škola · Mladá Boleslav · EQF 6</p>
+            <ul>
+              <li>analýza a strategie podniku</li>
+              <li>statistické metody</li>
+              <li>marketingový výzkum</li>
+              <li>finance v podniku</li>
+            </ul>
+          </div>
+        </article>
+        <article class="row reveal">
+          <span class="when">2020 – 2024</span>
+          <div class="what">
+            <h3>Střední vzdělání s maturitou – Informační technologie</h3>
+            <p class="where">Střední průmyslová škola Mladá Boleslav · EQF 4</p>
+            <ul>
+              <li>programování a vývoj aplikací v jazyce Java</li>
+              <li>tvorba e-shopů a webdesign (CSS, HTML, ReactJS, JavaScript)</li>
+              <li>správa počítačových sítí</li>
+              <li>základy grafiky</li>
+            </ul>
+          </div>
+        </article>
+        <article class="row reveal">
+          <span class="when">04/2025</span>
+          <div class="what">
+            <h3>Úvod do umělé inteligence (Elements of AI)</h3>
+            <p class="where">University of Helsinki · online osvědčení</p>
+            <ul>
+              <li>základní koncepty umělé inteligence a řešení problémů pomocí AI</li>
+              <li>principy strojového učení (machine learning)</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ========== ZKUŠENOSTI ========== -->
+    <section class="block tint" id="zkusenosti">
+      <div class="block-head reveal">
+        <p class="label">Zkušenosti</p>
+        <h2>Pracovní <em>zkušenosti</em></h2>
+      </div>
+      <div class="rows">
+
+        <article class="row reveal">
+          <span class="when">09/2026 – dnes</span>
+          <div class="what">
+            <h3>Student Talent Program – Leader týmu Digitalizace a automatizace</h3>
+            <p class="where">Škoda Auto a.s. · Mladá Boleslav</p>
+            <ul>
+              <li>koordinace projektů v rámci STP týmu digitalizace</li>
+              <li>spolupráce napříč týmy</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="row reveal">
+          <span class="when">10/2025 – dnes</span>
+          <div class="what">
+            <h3>Student Talent Program – Členka týmu digitalizace a automatizace</h3>
+            <p class="where">Škoda Auto a.s. · Mladá Boleslav</p>
+            <ul>
+              <li>tvorba Power aplikace – propojení mladých talentů s náboráři</li>
+              <li>výpomoc s tvorbou a nasazením Registrační Power aplikace pro Student Talent Program</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="row reveal">
+          <span class="when">02/2026 – dnes</span>
+          <div class="what">
+            <h3>Stáž – Nábor a talentové programy (STE/4)</h3>
+            <p class="where">Škoda Auto a.s. · Mladá Boleslav</p>
+            <ul>
+              <li>příprava nástupních školení</li>
+              <li>komunikace se stážisty a administrativa</li>
+              <li>tvorba materiálů pro interní akce</li>
+              <li>automatizace excel tabulek</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="row reveal">
+          <span class="when">04/2025 – 01/2026</span>
+          <div class="what">
+            <h3>Stáž – Podpora inovací interiérového osvětlení (EKC/3)</h3>
+            <p class="where">Škoda Auto a.s. · Mladá Boleslav</p>
+            <ul>
+              <li>organizace zákaznické kliniky pro sběr dat k diplomové práci studenta</li>
+              <li>průzkum konkurence</li>
+              <li>tvorba objednávek a technických dokumentů</li>
+              <li>prezentace projektů</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="row reveal">
+          <span class="when">07/2025</span>
+          <div class="what">
+            <h3>Tvorba marketingového obsahu na sociální sítě a fotografování</h3>
+            <p class="where">Kariéra sportovců, z.s. · Liberec</p>
+            <ul>
+              <li>marketingová tvorba v rámci týdenní akce pro sportovce</li>
+            </ul>
+          </div>
+        </article>
+        <article class="row reveal">
+          <span class="when">10/2022 - 03/2025</span>
+          <div class="what">
+            <h3>Barista - obsluha kavárny</h3>
+            <p class="where">Cadé Rendez-vous - Kosmonosy</p>
+            <ul>
+              <li>komunikace se zákazníky</li>
+              <li>příprava snídaní</li>
+              <li>příprava kávy a servírování</li>
+            </ul>
+          </div>
+        </article>
+        <article class="row reveal">
+          <span class="when">03 – 04/2023</span>
+          <div class="what">
+            <h3>Správa a tvorba databází v rámci projektu ERASMUS+</h3>
+            <p class="where">Tomás Pérez Benz · Malaga, Španělsko</p>
+            <ul>
+              <li>návrh databázového systému</li>
+              <li>výpomoc s tvorbou aplikace</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="row reveal">
+          <span class="when">02/2022</span>
+          <div class="what">
+            <h3>Stáž – Správce databází</h3>
+            <p class="where">Comfeel · Mnichovo Hradiště</p>
+            <ul>
+              <li>údržba a aktualizace interní databáze</li>
+              <li>práce s SQL příkazy</li>
+              <li>kontrola datové konzistence a zálohování</li>
+            </ul>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ========== DOVEDNOSTI ========== -->
+    <section class="block" id="dovednosti">
+      <div class="block-head reveal">
+        <p class="label">Dovednosti</p>
+        <h2>Co <em>umím</em></h2>
+      </div>
+
+      <div class="skills">
+        <div class="skill-card reveal">
+          <h3>Programování &amp; web</h3>
+          <div class="chips"><span>Java</span><span>JavaScript</span><span>React.js</span><span>HTML /
+              CSS</span><span>Web design</span><span>Tvorba e-shopů</span><span>Shopify</span></div>
+        </div>
+        <div class="skill-card reveal">
+          <h3>Microsoft Platform</h3>
+          <div class="chips"><span>Power Apps</span><span>Power Automate</span><span>Základy Power
+              BI</span><span>SharePoint weby</span><span>Excel, Word, Power Point</span></div>
+        </div>
+        <div class="skill-card reveal">
+          <h3>Marketing &amp; design</h3>
+          <div class="chips"><span>Facebook Business Suite</span><span>Facebook Ads</span><span>Pinterest
+              Ads</span><span>Grafika v Canvě</span><span>Adobe Illustrator</span></div>
+        </div>
+        <div class="skill-card reveal">
+          <h3>Foto &amp; video</h3>
+          <div class="chips"><span>Fotografování</span><span>Adobe Lightroom</span><span>DaVinci Resolve Studio</span>
+          </div>
+        </div>
+        <div class="skill-card reveal">
+          <h3>Nástroje</h3>
+          <div class="chips"><span>JIRA</span><span>Personální systém DMS</span></div>
+        </div>
+      </div>
+
+      <div class="lang-wrap">
+        <div class="lang reveal">
+          <h3>Angličtina</h3>
+          <div class="bar"><label>Poslech</label><i style="--w:83%"></i><b>C1</b></div>
+          <div class="bar"><label>Čtení</label><i style="--w:83%"></i><b>C1</b></div>
+          <div class="bar"><label>Psaní</label><i style="--w:67%"></i><b>B2</b></div>
+          <div class="bar"><label>Samostatný ústní projev</label><i style="--w:67%"></i><b>B2</b></div>
+          <div class="bar"><label>Mluvená komunikace</label><i style="--w:67%"></i><b>B2</b></div>
+        </div>
+        <div class="lang reveal">
+          <h3>Španělština</h3>
+          <div class="bar"><label>Poslech</label><i style="--w:33%"></i><b>A2</b></div>
+          <div class="bar"><label>Čtení</label><i style="--w:33%"></i><b>A2</b></div>
+          <div class="bar"><label>Psaní</label><i style="--w:17%"></i><b>A1</b></div>
+          <div class="bar"><label>Samostatný ústní projev</label><i style="--w:17%"></i><b>A1</b></div>
+          <div class="bar"><label>Mluvená komunikace</label><i style="--w:17%"></i><b>A1</b></div>
+          <p class="note">Mateřský jazyk: čeština</p>
+        </div>
+      </div>
+
+      <div class="interests reveal">
+        <p class="label">Zájmy a koníčky</p>
+        <div class="chips big">
+          <span>Cestování</span>
+          <span>Horská turistika</span>
+          <span>Posilovna</span>
+          <span>Fotografování &amp; filmový vzhled videa</span>
+          <span>Šití vlastních oděvů</span>
+          <span>Cukrářská tvorba</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PROJEKTY ========== -->
+    <section class="projects" id="projekty">
+      <div class="projects-head reveal">
+        <p class="label light">Projekty</p>
+        <h2>Projekty <em> které jsem vytvořila</em></h2>
+        <br>
+        <p class="muted">E-shopy, střih videí, fotografie a marketingové materiály.</p>
+      </div>
+      <!-- ---- FOTOGRAFIE ---- -->
+      <div class="proj-block">
+        <div class="proj-title reveal">
+          <span class="spiral mini"></span>
+          <h3>Fotografie</h3>
+          <p>Focení je něco, co mě vždy bavilo na amatérské úrovni. Ráda pozoruji svět kolem sebe a zachycuji jednotlivé
+            chvilky na snímky. Někdy to na fotografii ale nevypadá úplně jak v časopisu a na řadu přichází můj oblíbený
+            color grading a úpravy, které fotku přesunou do mého stylu. Ráda se k nim pak vracím a připomenu si, jak
+            kouzelné okamžiky jsem měla to štěstí vidět.</p>
+        </div>
+        <div class="photo-grid">
+          <figure class="media feature reveal-img" data-zoom data-label="DSC06841.jpg"><img src="./img/DSC06841.jpg"
+              alt="Fotografie 1" loading="lazy" onerror="this.remove()"></figure>
+          <figure class="media reveal-img" data-zoom data-label="DSC06917-2.png"><img src="./img/DSC06917-2.png"
+              alt="Fotografie 2" loading="lazy" onerror="this.remove()"></figure>
+          <figure class="media reveal-img" data-zoom data-label="DSC07007-2.jpg"><img src="./img/DSC07007-2.jpg"
+              alt="Fotografie 3" loading="lazy" onerror="this.remove()"></figure>
+          <figure class="media reveal-img" data-zoom data-label="DSC06952-3.jpg"><img src="./img/DSC06952-3.jpg"
+              alt="Fotografie 4" loading="lazy" onerror="this.remove()"></figure>
+          <figure class="media reveal-img" data-zoom data-label="IMG_9778.jpg"><img src="./img/IMG_9778.jpg"
+              alt="Fotografie 5" loading="lazy" onerror="this.remove()"></figure>
+          <figure class="media reveal-img" data-zoom data-label="IMG_9771.jpg"><img src="./img/IMG_9771.jpg"
+              alt="Fotografie 6" loading="lazy" onerror="this.remove()"></figure>
+          <figure class="media reveal-img" data-zoom data-label="IMG_9822.jpg"><img src="./img/IMG_9822.jpg"
+              alt="Fotografie 7" loading="lazy" onerror="this.remove()"></figure>
+          <figure class="media reveal-img" data-zoom data-label="IMG_9914.jpg"><img src="./img/IMG_9914.jpg"
+              alt="Fotografie 8" loading="lazy" onerror="this.remove()"></figure>
+          <figure class="media reveal-img" data-zoom data-label="IMG_0838.jpg"><img src="./img/IMG_0838.jpg"
+              alt="Fotografie 9" loading="lazy" onerror="this.remove()"></figure>
+          <figure class="media reveal-img" data-zoom data-label="IMG_9737.jpg"><img src="./img/IMG_9737.jpg"
+              alt="Fotografie 10" loading="lazy" onerror="this.remove()"></figure>
+          <figure class="media reveal-img" data-zoom data-label="IMG_9733.jpg"><img src="./img/IMG_9733.jpg"
+              alt="Fotografie 11" loading="lazy" onerror="this.remove()"></figure>
+          <figure class="media reveal-img" data-zoom data-label="IMG_1300.png"><img src="./img/IMG_1300.png"
+              alt="Fotografie 12" loading="lazy" onerror="this.remove()"></figure>
+          <figure class="media reveal-img" data-zoom data-label="IMG_0749.jpg"><img src="./img/IMG_0749.jpg"
+              alt="Fotografie 13" loading="lazy" onerror="this.remove()"></figure>
+        </div>
+
+      <!-- ---- E-SHOPY ---- -->
+      <div class="proj-block">
+        <div class="proj-title reveal">
+          <span class="spiral mini"></span>
+          <h3>E-shopy</h3>
+
+        </div>
+        <div class="grid g3">
+
+          <!-- E-shop 1 -->
+          <article class="card reveal">
+            <div class="slider r169" data-label="img/eshop-1/1.jpg, 2.jpg, 3.jpg …">
+              <div class="slides">
+                <img src="./img/eshop1.1.png" alt="E-shop 1 – screen 1" loading="lazy" onerror="this.remove()">
+                <img src="./img/eshop1.2.png" alt="E-shop 1 – screen 2" loading="lazy" onerror="this.remove()">
+                <img src="./img/eshop1.3.png" alt="E-shop 1 – screen 3" loading="lazy" onerror="this.remove()">
+                <img src="./img/eshop1.4.png" alt="E-shop 1 – screen 4" loading="lazy" onerror="this.remove()">
+                <img src="./img/eshop1.5.png" alt="E-shop 1 – screen 5" loading="lazy" onerror="this.remove()">
+                <img src="./img/eshop1.6.png" alt="E-shop 1 – screen 5" loading="lazy" onerror="this.remove()">
+                <!-- další screen přidáš zkopírováním jednoho řádku <img> -->
+              </div>
+              <button class="sl-btn prev" aria-label="Předchozí">‹</button>
+              <button class="sl-btn next" aria-label="Další">›</button>
+              <span class="sl-count"></span>
+            </div>
+            <h4>Car studio shop</h4>
+            <p>Tento e-shop byl tvořen na zakázku k již existující firmě, která polepuje auta. E-shop měl působit
+              jednoduše, minimalisticky a přehledně pro zákazníka.</p>
+            <div class="chips small"><span>HTML/CSS</span><span>JavaScript</span><span>Shopify</span></div>
+
+          </article>
+
+          <!-- E-shop 2 -->
+          <article class="card reveal" style="--d:.1s">
+            <div class="slider r169" data-label="img/eshop-1/1.jpg, 2.jpg, 3.jpg …">
+              <div class="slides">
+                <img src="./img/eshop2.1.png" alt="E-shop 1 – screen 1" loading="lazy" onerror="this.remove()">
+                <img src="./img/eshop2.2.png" alt="E-shop 1 – screen 2" loading="lazy" onerror="this.remove()">
+                <img src="./img/eshop2.3.png" alt="E-shop 1 – screen 3" loading="lazy" onerror="this.remove()">
+                <img src="./img/eshop2.4.png" alt="E-shop 1 – screen 4" loading="lazy" onerror="this.remove()">
+                <img src="./img/eshop2.5.png" alt="E-shop 1 – screen 5" loading="lazy" onerror="this.remove()">
+
+                <!-- další screen přidáš zkopírováním jednoho řádku <img> -->
+              </div>
+              <button class="sl-btn prev" aria-label="Předchozí">‹</button>
+              <button class="sl-btn next" aria-label="Další">›</button>
+              <span class="sl-count"></span>
+            </div>
+            <h4>Zeniforia pilates desky</h4>
+            <p>Tento e-shop byl vytvořen pro fiktivní firmu, která měla prodávat pilates reformery na doma. E-shop měl
+              působit jemně, žensky a předávat informaci o tom, na co je tento produkt dobrý.</p>
+            <div class="chips small"><span>HTML/CSS</span><span>JavaScript</span><span>Shopify</span></div>
+
+          </article>
+
+          <!-- E-shop 3 -->
+          <article class="card reveal" style="--d:.2s">
+            <div class="slider r169" data-label="img/eshop-1/1.jpg, 2.jpg, 3.jpg …">
+              <div class="slides">
+                <img src="./img/eshop3.1.png" alt="E-shop 1 – screen 1" loading="lazy" onerror="this.remove()">
+                <img src="./img/eshop3.5.png" alt="E-shop 1 – screen 2" loading="lazy" onerror="this.remove()">
+                <img src="./img/eshop3.2.png" alt="E-shop 1 – screen 5" loading="lazy" onerror="this.remove()">
+                <img src="./img/eshop3.3.png" alt="E-shop 1 – screen 3" loading="lazy" onerror="this.remove()">
+                <img src="./img/eshop3.4.png" alt="E-shop 1 – screen 4" loading="lazy" onerror="this.remove()">
+
+                <!-- další screen přidáš zkopírováním jednoho řádku <img> -->
+              </div>
+              <button class="sl-btn prev" aria-label="Předchozí">‹</button>
+              <button class="sl-btn next" aria-label="Další">›</button>
+              <span class="sl-count"></span>
+            </div>
+            <h4>BB art</h4>
+            <p>Maturitní práce vytvořená pro účel prodeje uměleckých děl. Cílem bylo udělat přehledný a jednoduchý
+              e-shop i s platební branou a databází.</p>
+            <div class="chips small"><span>HTML/CSS</span><span>JavaScript</span><span>Stripe</span></div>
+
+          </article>
+
+        </div>
+      </div>
+
+      <!-- ---- VIDEA ---- -->
+      <div class="proj-block">
+        <div class="proj-title reveal">
+          <span class="spiral mini"></span>
+          <h3>Videotvorba</h3>
+
+        </div>
+        <div class="grid g3">
+
+          <article class="card reveal">
+            <div class="media r169" data-label="video/video-1.mp4">
+              <video src="./video/Croatia edit5.mp4" poster="img/video-1-poster.jpg" data-autoplay controls muted loop
+                playsinline preload="metadata" onerror="this.remove()"></video>
+            </div>
+            <h4>Momenty na pobřeží</h4>
+            <p>Video bylo upraveno a colorgradováno v aplikaci DaVinci Resolve. Cílem bylo zachytit několik okamžiků a
+              vjemů do jednoho snímku, a to pomocí animovaných ptáků.</p>
+          </article>
+
+          <article class="card reveal" style="--d:.1s">
+            <div class="media r169" data-label="video/video-2.mp4">
+              <video src="./video/imeline1 Namecroatia5.mov" poster="img/video-2-poster.jpg" data-autoplay controls
+                muted loop playsinline preload="metadata" onerror="this.remove()"></video>
+            </div>
+            <h4>Moře uvnitř mušlí</h4>
+            <p>Opět se mi líbila myšlenka propojení více snímků a vjemů dohromady, proto vzniklo toto ztvárnění v podobě
+              mušlí.</p>
+          </article>
+
+          <article class="card reveal" style="--d:.2s">
+            <div class="media r169" data-label="video/video-3.mp4">
+              <video src="./video/Prague.mov" poster="img/video-3-poster.jpg" data-autoplay controls muted loop
+                playsinline preload="metadata" onerror="this.remove()"></video>
+            </div>
+            <h4>Pražské léto</h4>
+            <p>Praha je hodně fotogenické místo, a právě proto jsem jednoho letního dne vzala do ruky kameru a zachytila
+              krásy tohoto města.</p>
+          </article>
+
+        </div>
+      </div>
+
+
+        <!-- ---- MARKETING ---- -->
+        <div class="proj-block">
+          <div class="proj-title reveal">
+            <span class="spiral mini"></span>
+            <h3>Marketingové plakáty &amp; reklamy</h3>
+            <p>Ačkoliv jsem nepracovala na reálných marketigových projektech, vytvářela jsem několik plakátů pro
+              fiktivní firmy, kde jsem si osvojila grafické dovednosti, které jsou zatím na svých začátcích, ale směřují
+              stále dál. Tady je ukázka pár z nich: </p>
+          </div>
+          <div class="grid g4">
+            <figure class="media r57 reveal-img" data-zoom data-label="img/plakat-1.jpg"><img
+                src="./img/Snímek obrazovky 2026-10-28 224533.png" alt="Plakát 1" loading="lazy"
+                onerror="this.remove()">
+            </figure>
+            <figure class="media r57 reveal-img" data-zoom data-label="img/plakat-2.jpg"><img
+                src="./img/Princess diaries.png" alt="Plakát 2" loading="lazy" onerror="this.remove()"></figure>
+            <figure class="media r57 reveal-img" data-zoom data-label="img/plakat-3.jpg"><img
+                src="./img/8c7b4c89-9f4c-4b6c-951d-4c2bbf7458f4.jfif" alt="Plakát 3" loading="lazy"
+                onerror="this.remove()"></figure>
+            <figure class="media r57 reveal-img" data-zoom data-label="img/plakat-4.jpg"><img
+                src="./img/a098b236-4226-42be-a906-be7809481e55.jfif" alt="Plakát 4" loading="lazy"
+                onerror="this.remove()"></figure>
+          </div>
+        </div>
+    </section>
+
+    <!-- ========== KONTAKT ========== -->
+    <section class="contact" id="kontakt">
+      <div class="contact-title reveal">
+        <h2>Pojďme <em>tvořit</em><br>spolu</h2>
+        <span class="spiral s4"></span>
+        <span class="spiral s5"></span>
+      </div>
+      <div class="contact-info reveal">
+        <p class="label">E-mail</p>
+        <a href="mailto:stepanka.blazkova@post.cz" class="big-link">stepanka.blazkova@post.cz</a>
+        <p class="label">Telefon</p>
+        <a href="tel:+420605606349" class="big-link">+420 605 506 349</a>
+        <p class="label">Sociální sítě</p>
+        <div class="socials">
+          <a href="https://www.linkedin.com/in/štěpánka-blažková-3b9733262" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+        <a href="./img/Blažková_Štěpánka_CV_en.pdf" class="btn" download>Stáhnout životopis (PDF)</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <span>© <span id="year"></span> Štěpánka Blažková</span>
+    <a href="#top">Nahoru ↑</a>
+  </footer>
+
+  <!-- Lightbox pro fotky a plakáty -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lb-close" aria-label="Zavřít">×</button>
+    <img src="" alt="">
+  </div>
+
+  <script src="/script.js"></script>git remote add origin https://github.com/stepankablazkova-tech/stepanka-blazkova-web.git
+git branch -M main
+git push -u origin main
+</body>
+
+</html>
